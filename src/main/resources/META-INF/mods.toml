@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tektopia"
+version="${mod_version}"
+displayName="TekTopia"
+authors="Tango Tek (original), port by Toma"
+description='''Complete village overhaul! You build the village and your villagers adapt to your designs!'''
+
+[[dependencies.tektopia]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tektopia]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
